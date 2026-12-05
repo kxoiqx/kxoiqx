@@ -3,7 +3,7 @@
 
 <h1 align="center">kxoiqx</h1>
 
-<p align="center">I like cats and microcontrollers. I'm aiming for a career in cybersecurity.</p>
+<p align="center">Applied Computer Science student. I like cats and microcontrollers.</p>
 
 <p align="center">
   <a href="https://github.com/kxoiqx"><img src="https://img.shields.io/badge/GITHUB-0d2847?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -11,7 +11,5 @@
 </p>
 
 ## Currently learning
-- Applied Computer Science student
 - C++
 - Microcontrollers (Arduino)
-- Networking and security basics
