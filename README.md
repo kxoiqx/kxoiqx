@@ -10,10 +10,8 @@
   <a href="https://discord.com/users/387715309664075786"><img src="https://img.shields.io/badge/DISCORD-0d2847?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
-## Studies
-Applied Computer Science student
-
 ## Currently learning
+- Applied Computer Science student
 - C++
 - Microcontrollers (Arduino)
 - Networking and security basics
